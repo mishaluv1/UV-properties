@@ -59,18 +59,18 @@ export default function Footer() {
                         <h4 className="footer__heading">Contact</h4>
                         <ul className="footer__contact">
                             <li>
-                                <i className="ri-map-pin-line"></i> 123 Luxury Lane, Suite 500
+                                <i className="ri-map-pin-line"></i> 123 kallucafe,
                                 <br />
-                                Beverly Hills, CA 90210
+                                kerala, india
                             </li>
                             <li>
                                 <i className="ri-phone-line"></i>{' '}
-                                <a href="tel:+15551234567">+1 (555) 123-4567</a>
+                                <a href="tel:+15551234567">+91 8606-33</a>
                             </li>
                             <li>
                                 <i className="ri-mail-line"></i>{' '}
                                 <a href="mailto:hello@uvproperties.com">
-                                    hello@uvproperties.com
+                                 mishalmishal854@gmail.com
                                 </a>
                             </li>
                         </ul>
